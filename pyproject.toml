@@ -1,0 +1,10 @@
+[project]
+name = "rssdigest"
+version = "0.1.0"
+description = "Build compact Markdown digests from RSS and Atom feeds."
+authors = [{ name = "Haruto Watanabe" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+rssdigest = "rssdigest:main"
